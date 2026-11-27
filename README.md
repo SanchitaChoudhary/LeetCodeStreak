@@ -47,6 +47,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0279-perfect-squares) |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -135,18 +136,29 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
 | [0997-find-the-town-judge](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/1791-find-center-of-star-graph) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
