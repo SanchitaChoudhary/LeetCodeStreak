@@ -11,6 +11,7 @@
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0997-find-the-town-judge) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/1248-count-number-of-nice-subarrays) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -48,6 +49,7 @@
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0279-perfect-squares) |
 | [0785-is-graph-bipartite](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0785-is-graph-bipartite) |
+| [0994-rotting-oranges](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0994-rotting-oranges) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -153,6 +155,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/SanchitaChoudhary/LeetCodeStreak/tree/master/0994-rotting-oranges) |
 ## Graph Coloring
 |  |
 | ------- |
